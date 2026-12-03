@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e1.xml.gz"
-# 生成时间：2026-12-02 19:51:00
+# 生成时间：2026-12-03 23:26:21
 # udpxy：192.168.16.254:8866
 
 #EXTINF:-1 tvg-id="1" tvg-name="CCTV-1高清" tvg-logo="https://mockimg.dev/120x80/4A4545/FFFFFF.svg?text=CCTV-1%E9%AB%98%E6%B8%85&bold=true" group-title="央视频道",CCTV-1高清
@@ -318,7 +318,7 @@ http://192.168.16.254:8866/udp/239.94.1.7:5140/
 http://192.168.16.254:8866/udp/239.94.1.8:5140/
 
 #EXTINF:-1 tvg-id="1434" tvg-name="嘉佳卡通" tvg-logo="https://mockimg.dev/120x80/4A4545/FFFFFF.svg?text=%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A&bold=true" group-title="其他频道",嘉佳卡通
-http://192.168.16.254:8866/udp/239.94.1.10:5140/
+http://192.168.16.254:8866/udp/239.94.1.67:5140/
 
 #EXTINF:-1 tvg-name="熊猫爱生活高清专区" tvg-logo="https://mockimg.dev/120x80/4A4545/FFFFFF.svg?text=%E7%86%8A%E7%8C%AB%E7%88%B1%E7%94%9F%E6%B4%BB%E9%AB%98%E6%B8%85%E4%B8%93%E5%8C%BA&bold=true" group-title="其他频道",熊猫爱生活高清专区
 http://192.168.16.254:8866/udp/239.94.1.11:5140/
